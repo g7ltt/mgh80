@@ -6,6 +6,7 @@
 ; V8.2 - Improved SENDBYTE & GETBYTE 
 ; V8.3 - corrected SENDBYTE 
 ; V8.3mgh - adjusted for MGH80 hardware
+; V8.4mgh - bug fix
 ; Command Line to Compile: 
 ; zmac.exe -c -n --oo hex,cim,lst Z80MON08.ASM
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -408,7 +409,7 @@ TXT_MSGPRT: .BYTE " Enter Port:",END
 TXT_MSGVAL: .BYTE " Value:",END
 TXT_MSGCLS: .BYTE 27,"[2J",27,"[0;0f",END
 TXT_MSGHLP: .BYTE 13,10," ****** MGH80 Monitor   *** "
-            .BYTE " *** [V8.3mgh 01/2026]  ******"
+            .BYTE " *** [V8.4mgh 12/2026]  ******"
             .BYTE 13,10," d  Dump Memory(16 bytes)"
             .BYTE "  D  Dump Memory(256 bytes)"
             .BYTE 13,10," S  Set Memory           "

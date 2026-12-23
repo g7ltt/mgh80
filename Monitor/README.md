@@ -27,7 +27,7 @@ The monitor offers various commands, hitting "m" displays the full menu:
   *** MGH80 - Started ***
 
 >m
- ****** MGH80 Monitor   ***  *** [V8.3mgh 01/2026]  ******
+ ****** MGH80 Monitor   ***  *** [V8.4mgh 12/2026]  ******
  d  Dump Memory(16 bytes)  D  Dump Memory(256 bytes)
  S  Set Memory             T  ASCI bytes to Memory
  L  LIST                   A  ASSEMBLE
@@ -46,3 +46,6 @@ The code includes also BASIC
 
 
 This is originally based on work of Eric M. Klaus as described here: https://sites.google.com/site/ericmklaus/projects-1/z80minisystem
+
+
+NOTE: Optional files for running the MGH80 board with 19200 baud @ 7.3728MHz crystal - Z80MON083LTT_19200
