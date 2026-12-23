@@ -601,6 +601,9 @@ NEXT_IN_BIT: DJNZ   NEXT_IN_BIT    ;Delay 1/2 or 1 bit
              JP     NZ,NEXT_IN_BIT ; If not done NEXT_IN_BIT
                                    ;code between "READ PORTC" and this point
                                    ;takes about 20us to execute 
+             LD     B,18           ;Settle into stop bit (~59us @4MHz), else
+DEL_STOP:    DJNZ   DEL_STOP       ;a fast caller re-entering GETBYTE can
+                                   ;false-trigger STARTWAIT on D7=0
              LD     A,(RX_BYTE)    ;Get RX_BYTE
              POP    BC 
              RET
